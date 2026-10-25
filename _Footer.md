@@ -1,0 +1,1 @@
+Pages in this wiki summarize the docs in the repository, which are the source of truth. If something here disagrees with the code or the [docs](https://github.com/mahmoud-almalah/employee-manager-api/tree/develop/docs), the repository wins; please open an issue.
