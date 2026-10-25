@@ -1,6 +1,6 @@
 # Security
 
-The full policy is in [SECURITY.md](https://github.com/mahmoud-almalah/employee-manager-api/blob/master/SECURITY.md). This page summarizes it.
+The full policy is in [SECURITY.md](https://github.com/mahmoud-almalah/employee-manager-api/blob/develop/SECURITY.md). This page summarizes it.
 
 ## Reporting a vulnerability
 Do not open a public issue or discussion. Use the repository's **Security** tab and choose **Report a vulnerability**; reports stay private between you and the maintainer.
