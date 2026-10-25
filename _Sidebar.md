@@ -5,7 +5,7 @@
 - [Roles and Permissions](Roles-and-Permissions)
 - [Domain Model](Domain-Model)
 - [Roadmap](Roadmap)
-- [FAQ](FAQ)
+- [Security](Security)`n- [FAQ](FAQ)
 
 **Links**
 - [Repository](https://github.com/mahmoud-almalah/employee-manager-api)
