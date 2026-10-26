@@ -5,7 +5,7 @@ Work is tracked on the [project board](https://github.com/users/mahmoud-almalah/
 | Sprint | Theme | Scope | State |
 | --- | --- | --- | --- |
 | 1 | Foundation | Repo governance and CI, architecture fixes, error handling, Passport authentication, roles and permissions, the User module | Delivered as [v0.1.0](https://github.com/mahmoud-almalah/employee-manager-api/releases/tag/v0.1.0) |
-| 2 | Organization | Countries, cities, positions, work areas, shifts, supervisors, wiring them into the user | Planned |
+| 2 | Organization | Countries, cities, positions, work areas, shifts, supervisors, wiring them into the user | Delivered as [v0.2.0](https://github.com/mahmoud-almalah/employee-manager-api/releases/tag/v0.2.0) (see the [Sprint 2 review](https://github.com/mahmoud-almalah/employee-manager-api/blob/master/docs/agile/sprint-2.md)) |
 | 3 | Attendance and payroll | Holidays, attendance calculator, check in and out, leave, monthly report, salary increments, payments, payroll generation, expenses, authorization policies | Planned |
 | 4 | Engagement and lifecycle | Meetings with clash detection, attendees and requests, notifications and the scheduler, insurance, the termination workflow, API docs, release 1.0 | Planned |
 

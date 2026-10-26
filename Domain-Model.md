@@ -26,11 +26,11 @@ erDiagram
 | Entity | Purpose | Sprint |
 | --- | --- | --- |
 | User | An employee account: identity, contact, employment dates, salary, status | 1 (implemented) |
-| Country, City | Reference data for where people live and where work areas are | 2 |
-| Position | A job title | 2 |
-| Work area | A branch with a manager and opening hours | 2 |
-| Work shift | Morning, afternoon or night hours of a work area | 2 |
-| Supervisor | An external reviewer with their own table and login | 2 |
+| Country, City | Reference data for where people live and where work areas are | 2 (implemented) |
+| Position | A job title | 2 (implemented) |
+| Work area | A branch with a manager, status (`open`, `closed`, `under_maintenance`) and opening hours | 2 (implemented) |
+| Work shift | Morning, afternoon or night hours of a work area; may run past midnight, may not overlap another shift of the same area | 2 (implemented) |
+| Supervisor | An external reviewer with their own table and password (status `active` or `inactive`) | 2 (implemented) |
 | Official holiday | A holiday, optionally recurring | 3 |
 | Attendance record | One employee, one day: status, check in and out, hours, overtime | 3 |
 | Salary increment | A raise with previous and new salary and the HR user who made it | 3 |
